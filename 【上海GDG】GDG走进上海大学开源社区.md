@@ -12,6 +12,7 @@
 <img src="http://7xlwxw.com1.z0.glb.clouddn.com/2015-autumn-w01-sun%20(2).jpg" alt="活动现场" width="600" />
 
 随后由上海GDG的组织者Shaman为大家带来主题为《学习Google技术，不做井底之蛙》的分享。首先与大家一起观看了今年Google IO大会的视频，让大家接触到最新的Google技术。
+
 <img src="http://7xlwxw.com1.z0.glb.clouddn.com/2015-autumn-w01-sun%20(3).jpg" alt="活动现场" width="600" />
 
 Shaman请同学们分享自己所了解和正在使用的Google技术
